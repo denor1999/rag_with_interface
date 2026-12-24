@@ -1,0 +1,78 @@
+@reference "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.app-container {
+  @apply flex h-screen font-sans bg-[#f9fafb] dark:bg-[#0f0f11] text-gray-900 dark:text-gray-100 transition-colors duration-200;
+}
+
+.sidebar {
+  @apply w-64 shrink-0 bg-white dark:bg-[#0a0a0c] border-r border-gray-200 dark:border-gray-800 flex flex-col transition-colors duration-200;
+}
+
+.sidebar-new-chat-btn {
+  @apply w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-medium transition-all shadow-sm active:scale-[0.98] border
+         bg-white text-gray-700 border-gray-300 hover:bg-gray-50 hover:border-gray-400
+         dark:bg-[#1a1a1d] dark:text-gray-200 dark:border-gray-700 dark:hover:bg-[#2a2a2d] dark:hover:border-gray-600;
+}
+
+.sidebar-section-title {
+  @apply px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-gray-400;
+}
+
+.sidebar-history-item {
+  @apply w-full text-left px-3 py-2.5 rounded-lg text-sm transition-all truncate;
+}
+
+.sidebar-history-item-active {
+  @apply bg-gray-100 dark:bg-[#1a1a1d] text-gray-900 dark:text-white font-medium;
+}
+
+.sidebar-history-item-inactive {
+  @apply hover:bg-gray-50 dark:hover:bg-[#1a1a1d]/50 text-gray-600 dark:text-gray-400;
+}
+
+.header {
+  @apply flex items-center justify-between px-6 py-3 border-b border-gray-200 dark:border-gray-800 bg-white/80 dark:bg-[#0f0f11]/80 backdrop-blur-md sticky top-0 z-10;
+}
+
+.header-label {
+  @apply text-sm font-medium text-gray-500 dark:text-gray-400;
+}
+
+.header-model-select {
+  @apply bg-gray-50 dark:bg-[#1a1a1d] border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-1.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer;
+}
+
+.header-theme-btn {
+  @apply p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-[#1a1a1d] transition-colors text-xl;
+}
+
+.chat-area {
+  @apply flex-1 overflow-y-auto px-4 py-6;
+}
+
+.chat-messages-container {
+  @apply max-w-3xl mx-auto space-y-6 pb-20;
+}
+
+.input-container {
+  @apply p-4 bg-gradient-to-t from-[#f9fafb] via-[#f9fafb] to-transparent dark:from-[#0f0f11] dark:via-[#0f0f11] dark:to-transparent fixed bottom-0 right-0 left-64;
+}
+
+.input-box {
+  @apply max-w-3xl mx-auto flex items-end gap-2 bg-white dark:bg-[#1a1a1d] border border-gray-300 dark:border-gray-700 rounded-2xl px-3 py-2 focus-within:ring-2 focus-within:ring-blue-500/50 focus-within:border-blue-500 transition-all shadow-sm;
+}
+
+.input-textarea {
+  @apply flex-1 bg-transparent resize-none outline-none text-[15px] py-2 max-h-40 text-gray-900 dark:text-gray-100 placeholder-gray-400;
+}
+
+.input-send-btn {
+  @apply shrink-0 w-9 h-9 mb-1 rounded-xl flex items-center justify-center transition-all active:scale-95 shadow-sm border disabled:opacity-50 disabled:cursor-not-allowed
+         bg-white text-gray-700 border-gray-300 hover:bg-gray-50 hover:border-gray-400
+         dark:bg-[#2a2a2d] dark:text-gray-200 dark:border-gray-700 dark:hover:bg-[#3a3a3d] dark:hover:border-gray-600;
+}
+
+.input-disclaimer {
+  @apply text-center text-xs text-gray-400 mt-2;
+}

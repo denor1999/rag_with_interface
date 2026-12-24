@@ -1,0 +1,8 @@
+requests
+psycopg2-binary
+pgvector
+numpy
+pandas
+ultralytics
+opencv-python-headless
+Pillow
